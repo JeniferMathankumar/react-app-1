@@ -116,7 +116,7 @@ function App() {
             <ul>
               <FaFacebook className='icons'/>
               <FaTwitter className='icons'/>
-              <FaInstagram className='icons'/>
+              
             </ul>
 
           </div>
